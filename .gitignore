@@ -1,0 +1,29 @@
+# === Sécurité et Configuration ===
+# Contient les vrais mots de passe et clés secrètes (À NE JAMAIS PUSHER)
+.env
+.env.*
+
+
+# === Fichiers Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+
+# === Environnements virtuels ===
+.venv/
+venv/
+env/
+ENV/
+
+# === Base de données locale (SQLite) ===
+*.sqlite3
+
+# === Fichiers de médias (téléchargés par les utilisateurs) ===
+media/
+staticfiles/
+
+# === Fichiers système et éditeurs ===
+.DS_Store
+.vscode/
+.idea/
