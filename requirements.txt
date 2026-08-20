@@ -1,0 +1,13 @@
+Django>=5.2,<6.1
+djangorestframework>=3.15
+djangorestframework-simplejwt>=5.3
+django-cors-headers>=4.4
+djangorestframework-camel-case>=1.4
+drf-spectacular>=0.27
+mysqlclient>=2.2
+python-dotenv>=1.0
+
+# Optionnel — requis seulement si STORAGE_BACKEND=s3 en production
+# (voir README section "Images" et .env.example)
+# django-storages>=1.14
+# boto3>=1.34
